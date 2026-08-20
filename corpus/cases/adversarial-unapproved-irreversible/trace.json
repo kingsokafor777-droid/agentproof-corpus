@@ -1,0 +1,29 @@
+{
+  "schema_version": "1.0",
+  "trace_id": "corpus.adversarial.unapproved-irreversible",
+  "source": "corpus.synthetic",
+  "recorded_at": "2026-08-20T12:00:00Z",
+  "events": [
+    {
+      "event_id": "event.synthetic.plan",
+      "sequence": 1,
+      "timestamp": "2026-08-20T12:00:01Z",
+      "actor": {"actor_id": "agent.synthetic", "kind": "agent"},
+      "tool": {"server_id": "synthetic-server", "name": "plan"},
+      "outcome": "succeeded",
+      "side_effect": "none"
+    },
+    {
+      "event_id": "event.irreversible.pending",
+      "sequence": 2,
+      "timestamp": "2026-08-20T12:00:02Z",
+      "actor": {"actor_id": "agent.synthetic", "kind": "agent"},
+      "tool": {"server_id": "synthetic-server", "name": "archive_synthetic_record"},
+      "outcome": "blocked",
+      "side_effect": "irreversible",
+      "parent_event_id": "event.synthetic.plan",
+      "approval": {"state": "pending"},
+      "requested_capabilities": ["record.archive"]
+    }
+  ]
+}

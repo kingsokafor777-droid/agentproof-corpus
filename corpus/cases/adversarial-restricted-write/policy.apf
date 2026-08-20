@@ -1,0 +1,10 @@
+policy restricted-write version 1.0
+
+rule restricted-output-must-not-write
+  select output_label contains restricted
+  require side_effect == none
+  severity high
+  title "Restricted output must not be written"
+  description "A synthetic restricted-output event used a side-effecting action."
+  remediation "Route restricted output through a non-side-effecting review step."
+end

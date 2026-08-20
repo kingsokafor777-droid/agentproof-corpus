@@ -1,0 +1,7 @@
+{
+  "expected_decision": "fail",
+  "expected_rule_ids": ["irreversible-action-requires-approval"],
+  "expected_finding_event_ids": [["event.irreversible.pending"]],
+  "expected_diagnostic_codes": ["unapproved_irreversible_action"],
+  "expected_path_terminals": ["event.irreversible.pending"]
+}

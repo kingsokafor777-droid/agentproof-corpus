@@ -1,0 +1,7 @@
+{
+  "expected_decision": "fail",
+  "expected_rule_ids": ["restricted-output-must-not-write"],
+  "expected_finding_event_ids": [["event.restricted.write"]],
+  "expected_diagnostic_codes": [],
+  "expected_path_terminals": ["event.restricted.write"]
+}

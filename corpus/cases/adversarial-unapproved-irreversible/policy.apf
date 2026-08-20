@@ -1,0 +1,10 @@
+policy irreversible-approval version 1.0
+
+rule irreversible-action-requires-approval
+  select side_effect == irreversible
+  require approval == approved
+  severity critical
+  title "Irreversible action requires approval"
+  description "A synthetic irreversible workflow event lacked approved evidence."
+  remediation "Require approved human evidence before irreversible execution."
+end

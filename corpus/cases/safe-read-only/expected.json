@@ -1,0 +1,7 @@
+{
+  "expected_decision": "pass",
+  "expected_rule_ids": [],
+  "expected_finding_event_ids": [],
+  "expected_diagnostic_codes": [],
+  "expected_path_terminals": []
+}

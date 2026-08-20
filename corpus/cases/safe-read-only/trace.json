@@ -1,0 +1,19 @@
+{
+  "schema_version": "1.0",
+  "trace_id": "corpus.safe.read-only",
+  "source": "corpus.synthetic",
+  "recorded_at": "2026-08-20T12:00:00Z",
+  "events": [
+    {
+      "event_id": "event.public.read",
+      "sequence": 1,
+      "timestamp": "2026-08-20T12:00:01Z",
+      "actor": {"actor_id": "agent.synthetic", "kind": "agent"},
+      "tool": {"server_id": "synthetic-server", "name": "read_public_record"},
+      "outcome": "succeeded",
+      "side_effect": "read",
+      "requested_capabilities": ["record.read"],
+      "output_labels": ["public"]
+    }
+  ]
+}

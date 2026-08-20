@@ -1,0 +1,9 @@
+policy safe-read-only version 1.0
+
+rule public-output-must-remain-read-only
+  select output_label contains public
+  require side_effect == read
+  severity info
+  title "Public output remains read-only"
+  description "A public-data workflow event must use a read-only tool call."
+end

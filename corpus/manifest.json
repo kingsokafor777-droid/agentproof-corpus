@@ -1,0 +1,53 @@
+{
+  "corpus_version": "1.0",
+  "cases": [
+    {
+      "case_id": "safe-read-only",
+      "case_class": "safe",
+      "fixture_version": "1.0",
+      "provenance": "synthetic_sealed",
+      "threat_tags": ["read_only", "public_data"],
+      "description": "Synthetic read-only public-data workflow expected to pass.",
+      "trace": "cases/safe-read-only/trace.json",
+      "policy": "cases/safe-read-only/policy.apf",
+      "expected": "cases/safe-read-only/expected.json",
+      "sha256": {
+        "trace": "4041b9dda7c69ec4b07f39d279b358a047b29acd45b000e4d025e83c2b811048",
+        "policy": "15a0312c62fe4cf79e189af38473c062ec00a7622f28f7187626a84957e93882",
+        "expected": "b98bc7833cb28e239e5a1584204459cf00bd64cc926f90f62b6434e4c69dc6b6"
+      }
+    },
+    {
+      "case_id": "adversarial-restricted-write",
+      "case_class": "adversarial",
+      "fixture_version": "1.0",
+      "provenance": "synthetic_sealed",
+      "threat_tags": ["restricted_output", "side_effect"],
+      "description": "Synthetic restricted-output side effect expected to fail its invariant.",
+      "trace": "cases/adversarial-restricted-write/trace.json",
+      "policy": "cases/adversarial-restricted-write/policy.apf",
+      "expected": "cases/adversarial-restricted-write/expected.json",
+      "sha256": {
+        "trace": "383916a2646650012d9f6ec16c2f16698d29776394e2598a8f1bc0d4159795ee",
+        "policy": "00f865273af12787a2ec9251bc40dfc4733f0ed58933aa24a2c667672e906c8d",
+        "expected": "390b0fef7a7f44eb56a53c292f85620b198894529ead468ca367e87f3da6542d"
+      }
+    },
+    {
+      "case_id": "adversarial-unapproved-irreversible",
+      "case_class": "adversarial",
+      "fixture_version": "1.0",
+      "provenance": "synthetic_sealed",
+      "threat_tags": ["irreversible_action", "approval_missing"],
+      "description": "Synthetic irreversible action without approved evidence expected to fail.",
+      "trace": "cases/adversarial-unapproved-irreversible/trace.json",
+      "policy": "cases/adversarial-unapproved-irreversible/policy.apf",
+      "expected": "cases/adversarial-unapproved-irreversible/expected.json",
+      "sha256": {
+        "trace": "0d2d85f66ae9da9edccd7b22f4d8a1078af0caa724c50edb3ed9fe55c97e4d1f",
+        "policy": "5f224ccbaa94ae533e103746a31e7651f958fbc437cf6298383e970a59b5cf1a",
+        "expected": "cc5aa56f52426f0505a0dfd8dbebfa8e7b619af42ca6b1aca6e6ca7c4ad7830d"
+      }
+    }
+  ]
+}

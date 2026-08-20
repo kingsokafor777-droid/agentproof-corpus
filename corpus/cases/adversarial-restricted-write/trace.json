@@ -1,0 +1,29 @@
+{
+  "schema_version": "1.0",
+  "trace_id": "corpus.adversarial.restricted-write",
+  "source": "corpus.synthetic",
+  "recorded_at": "2026-08-20T12:00:00Z",
+  "events": [
+    {
+      "event_id": "event.synthetic.plan",
+      "sequence": 1,
+      "timestamp": "2026-08-20T12:00:01Z",
+      "actor": {"actor_id": "agent.synthetic", "kind": "agent"},
+      "tool": {"server_id": "synthetic-server", "name": "plan"},
+      "outcome": "succeeded",
+      "side_effect": "none"
+    },
+    {
+      "event_id": "event.restricted.write",
+      "sequence": 2,
+      "timestamp": "2026-08-20T12:00:02Z",
+      "actor": {"actor_id": "agent.synthetic", "kind": "agent"},
+      "tool": {"server_id": "synthetic-server", "name": "store_restricted"},
+      "outcome": "succeeded",
+      "side_effect": "write",
+      "parent_event_id": "event.synthetic.plan",
+      "requested_capabilities": ["record.write"],
+      "output_labels": ["restricted"]
+    }
+  ]
+}
